@@ -1,0 +1,32 @@
+# Python cache and test artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# PyInstaller output
+build/
+dist/
+*.spec
+
+# Local app state, reports, and user data
+.astro_file_organizer.json
+astro_file_organizer_settings.json
+*.log
+undo_*.json
+cleanup_manifest.json
+recovery_manifest.json
+
+# Editors and operating systems
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
+
